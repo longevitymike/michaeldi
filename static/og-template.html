@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Mono&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      width: 1200px;
+      height: 630px;
+      background: #000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+    /* Vignette */
+    body::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at center, transparent 0%, transparent 40%, rgba(0,0,0,0.8) 100%);
+      pointer-events: none;
+    }
+    .content {
+      text-align: center;
+      z-index: 1;
+    }
+    h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 140px;
+      color: #fff;
+      letter-spacing: 12px;
+      margin-bottom: 20px;
+    }
+    p {
+      font-family: 'Space Mono', monospace;
+      font-size: 28px;
+      color: #555;
+      letter-spacing: 16px;
+      text-transform: uppercase;
+    }
+    .line {
+      width: 200px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #333, transparent);
+      margin: 50px auto 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="content">
+    <h1>MICHAEL DI</h1>
+    <p>Builder</p>
+    <div class="line"></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premium Font Pairings - Michael Di</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Mono:wght@400&family=Antonio:wght@700&family=IBM+Plex+Mono:wght@400&family=Archivo+Black&family=DM+Mono:wght@400&family=Oswald:wght@700&family=Azeret+Mono:wght@400&family=Big+Shoulders+Display:wght@800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #000;
+      color: #fff;
+      min-height: 100vh;
+      padding: 60px 40px;
+    }
+    .pairing {
+      margin-bottom: 100px;
+      padding-bottom: 100px;
+      border-bottom: 1px solid #111;
+    }
+    .pairing:last-child {
+      border-bottom: none;
+    }
+    .label {
+      font-family: 'Space Mono', monospace;
+      font-size: 11px;
+      color: #00f6e0;
+      letter-spacing: 0.15em;
+      margin-bottom: 40px;
+      text-transform: uppercase;
+    }
+    .name {
+      font-size: clamp(56px, 15vw, 160px);
+      line-height: 0.9;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+    .tagline {
+      font-size: clamp(14px, 2.5vw, 20px);
+      color: #555;
+      letter-spacing: 0.4em;
+      text-transform: uppercase;
+    }
+    .fonts {
+      font-family: 'Space Mono', monospace;
+      font-size: 10px;
+      color: #333;
+      margin-top: 30px;
+      letter-spacing: 0.05em;
+    }
+    .vibe {
+      font-family: 'Space Mono', monospace;
+      font-size: 10px;
+      color: #00f6e0;
+      margin-top: 8px;
+      letter-spacing: 0.05em;
+      opacity: 0.7;
+    }
+
+    /* Pairing 1: Bebas Neue + Space Mono (Cinematic) */
+    .p1 .name { font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.08em; }
+    .p1 .tagline { font-family: 'Space Mono', monospace; }
+
+    /* Pairing 2: Antonio + IBM Plex Mono (Precision) */
+    .p2 .name { font-family: 'Antonio', sans-serif; font-weight: 700; letter-spacing: 0.03em; }
+    .p2 .tagline { font-family: 'IBM Plex Mono', monospace; }
+
+    /* Pairing 3: Archivo Black + DM Mono (Heavy) */
+    .p3 .name { font-family: 'Archivo Black', sans-serif; letter-spacing: -0.01em; }
+    .p3 .tagline { font-family: 'DM Mono', monospace; }
+
+    /* Pairing 4: Oswald + Azeret Mono (Military) */
+    .p4 .name { font-family: 'Oswald', sans-serif; font-weight: 700; }
+    .p4 .tagline { font-family: 'Azeret Mono', monospace; }
+
+    /* Pairing 5: Big Shoulders Display + JetBrains Mono (Industrial) */
+    .p5 .name { font-family: 'Big Shoulders Display', sans-serif; font-weight: 800; letter-spacing: 0.04em; }
+    .p5 .tagline { font-family: 'JetBrains Mono', monospace; }
+
+  </style>
+</head>
+<body>
+
+  <div class="pairing p1">
+    <div class="label">01 — Bebas Neue + Space Mono</div>
+    <h1 class="name">Michael Di</h1>
+    <p class="tagline">Builder</p>
+    <div class="fonts">Name: Bebas Neue · Tagline: Space Mono</div>
+    <div class="vibe">↳ The Dark Knight. Cinematic titles. Nolan films.</div>
+  </div>
+
+  <div class="pairing p2">
+    <div class="label">02 — Antonio + IBM Plex Mono</div>
+    <h1 class="name">Michael Di</h1>
+    <p class="tagline">Builder</p>
+    <div class="fonts">Name: Antonio 700 · Tagline: IBM Plex Mono</div>
+    <div class="vibe">↳ Precision engineering. IBM Watson. Calculated.</div>
+  </div>
+
+  <div class="pairing p3">
+    <div class="label">03 — Archivo Black + DM Mono</div>
+    <h1 class="name">Michael Di</h1>
+    <p class="tagline">Builder</p>
+    <div class="fonts">Name: Archivo Black · Tagline: DM Mono</div>
+    <div class="vibe">↳ Heavy presence. Authority. Unmistakable.</div>
+  </div>
+
+  <div class="pairing p4">
+    <div class="label">04 — Oswald + Azeret Mono</div>
+    <h1 class="name">Michael Di</h1>
+    <p class="tagline">Builder</p>
+    <div class="fonts">Name: Oswald 700 · Tagline: Azeret Mono</div>
+    <div class="vibe">↳ Military precision. Tactical. Clean ops.</div>
+  </div>
+
+  <div class="pairing p5">
+    <div class="label">05 — Big Shoulders Display + JetBrains Mono</div>
+    <h1 class="name">Michael Di</h1>
+    <p class="tagline">Builder</p>
+    <div class="fonts">Name: Big Shoulders Display 800 · Tagline: JetBrains Mono</div>
+    <div class="vibe">↳ Industrial. Chicago steel. AI terminal.</div>
+  </div>
+
+</body>
+</html>
