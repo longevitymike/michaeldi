@@ -223,7 +223,7 @@
 			{#if isGlitching}
 				<span class="glitch-text">{glitchText}</span>
 			{:else if revealed}
-				<span class="revealed-text text-[4vw] md:text-[2.5vw] tracking-[0.2em]" style="font-family: 'Space Mono', monospace;">{userCity ? `${userCity}? Nice.` : 'm@michaeldi.com'}</span>
+				<span class="revealed-text text-[4vw] md:text-[2.5vw] tracking-[0.2em]" style="font-family: 'Space Mono', monospace;">{userCity ? `${userCity}? Nice.` : 'You found me.'}</span>
 			{:else}
 				Michael Di
 			{/if}
@@ -258,6 +258,18 @@
 			</p>
 		{/if}
 
+		<p
+			class="mt-8 text-sm tracking-[0.15em] transition-all duration-1000 delay-700 ease-out"
+			class:opacity-0={!mounted}
+			style="font-family: 'Space Mono', monospace; color: #888;"
+		>
+			Building in public, quietly.
+		</p>
+		<p class="mt-3 text-sm" style="font-family: 'Space Mono', monospace;">
+			<a class="link-main" href="https://chinaciv.ai" rel="noopener">ChinaCiv ↗</a>
+			<a class="link-sub" href="https://github.com/ChinaCivAI/chinaciv" rel="noopener">code</a>
+		</p>
+
 		<!-- Subtle accent line -->
 		<div
 			class="mx-auto mt-10 h-px bg-gradient-to-r from-transparent via-white/20 to-transparent transition-all duration-1000 delay-700"
@@ -284,6 +296,10 @@
 </main>
 
 <style>
+	.link-main { color: #fff; text-decoration: none; position: relative; z-index: 30; cursor: pointer; }
+	.link-sub { color: #888; font-size: 0.75rem; margin-left: 1rem; text-decoration: none; position: relative; z-index: 30; cursor: pointer; }
+	.link-main:hover, .link-sub:hover { text-decoration: underline; }
+	.link-main:focus-visible, .link-sub:focus-visible { outline: 1px solid #fff; outline-offset: 4px; }
 	:global(body) {
 		background: #000;
 		cursor: crosshair;

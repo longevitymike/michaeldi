@@ -9,8 +9,7 @@
 		title: 'Michael Di',
 		description: 'Builder. US + China.',
 		url: 'https://michaeldi.com',
-		image: 'https://michaeldi.com/og-image.png',
-		twitter: '@michaeldi_'
+		image: 'https://michaeldi.com/og-image.png'
 	};
 
 	// Smooth scroll with Lenis
@@ -54,8 +53,6 @@
 	<meta name="twitter:title" content={site.title} />
 	<meta name="twitter:description" content={site.description} />
 	<meta name="twitter:image" content={site.image} />
-	<meta name="twitter:site" content={site.twitter} />
-	<meta name="twitter:creator" content={site.twitter} />
 
 	<!-- Favicon -->
 	<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -73,15 +70,10 @@
 		"@type": "Person",
 		"name": "Michael Di",
 		"url": "https://michaeldi.com",
-		"jobTitle": "Founder & CEO",
-		"worksFor": {
-			"@type": "Organization",
-			"name": "YouthPerformance"
-		},
+		"jobTitle": "Founder",
 		"sameAs": [
-			"https://twitter.com/michaeldi_",
-			"https://linkedin.com/in/michaeldi",
-			"https://github.com/michaeldi"
+			"https://news.ycombinator.com/user?id=mikedi",
+			"https://github.com/ChinaCivAI"
 		],
 		"description": "Builder. US + China."
 	}
