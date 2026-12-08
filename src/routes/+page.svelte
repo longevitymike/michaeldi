@@ -285,7 +285,7 @@
 
 <style>
 	.link-main { color: #fff; text-decoration: none; position: relative; z-index: 30; cursor: pointer; }
-	.lbl { color: #888; font-size: 0.75rem; margin-right: 1rem; }
+	.lbl { color: #888; font-size: 0.75rem; margin-right: 1rem; display: inline-block; width: 3em; text-align: left; }
 	.sep { color: #888; margin: 0 0.6rem; }
 	.link-sub { color: #888; font-size: 0.75rem; text-decoration: none; position: relative; z-index: 30; cursor: pointer; }
 	.link-main:hover, .link-sub:hover { text-decoration: underline; }
