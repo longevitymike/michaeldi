@@ -71,6 +71,7 @@
 		"name": "Michael Di",
 		"url": "https://michaeldi.com",
 		"jobTitle": "Founder",
+		"worksFor": {"@type":"Organization","name":"RoseOcean","url":"https://roseocean.ai"},
 		"sameAs": [
 			"https://news.ycombinator.com/user?id=mikedi",
 			"https://github.com/ChinaCivAI"

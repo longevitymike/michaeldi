@@ -15,7 +15,6 @@
 	let holdProgress = $state(0);
 	let revealed = $state(false);
 	let isGlitching = $state(false);
-	let userCity = $state('');
 	let holdTimer: ReturnType<typeof setTimeout> | null = null;
 	let progressInterval: ReturnType<typeof setInterval> | null = null;
 
@@ -94,24 +93,9 @@
 		if (progressInterval) clearInterval(progressInterval);
 	}
 
-	async function fetchLocation() {
-		try {
-			const res = await fetch('https://ipapi.co/json/');
-			const data = await res.json();
-			if (data.city) {
-				userCity = data.city;
-			}
-		} catch {
-			userCity = '';
-		}
-	}
-
 	onMount(() => {
 		mounted = true;
 		isMobile = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
-
-		// Fetch user location
-		fetchLocation();
 
 		// Mouse tracking for desktop spotlight
 		const handleMouse = (e: MouseEvent) => {
@@ -223,7 +207,7 @@
 			{#if isGlitching}
 				<span class="glitch-text">{glitchText}</span>
 			{:else if revealed}
-				<span class="revealed-text text-[4vw] md:text-[2.5vw] tracking-[0.2em]" style="font-family: 'Space Mono', monospace;">{userCity ? `${userCity}? Nice.` : 'You found me.'}</span>
+				<span class="revealed-text text-[4vw] md:text-[2.5vw] tracking-[0.2em]" style="font-family: 'Space Mono', monospace;">You found me.</span>
 			{:else}
 				Michael Di
 			{/if}
@@ -254,7 +238,7 @@
 				class="mt-4 text-xs tracking-[0.3em] uppercase opacity-40 animate-fade-in"
 				style="font-family: 'Space Mono', monospace; color: #fff;"
 			>
-				{userCity ? 'Builder. US + China.' : 'You found me.'}
+				Builder. US + China.
 			</p>
 		{/if}
 
@@ -266,8 +250,12 @@
 			Building in public, quietly.
 		</p>
 		<p class="mt-3 text-sm" style="font-family: 'Space Mono', monospace;">
-			<a class="link-main" href="https://chinaciv.ai" rel="noopener">ChinaCiv ↗</a>
-			<a class="link-sub" href="https://github.com/ChinaCivAI/chinaciv" rel="noopener">code</a>
+			<span class="lbl">Now</span><a class="link-main" href="https://chinaciv.ai" rel="noopener">ChinaCiv ↗</a>
+			<span class="sep">·</span><a class="link-sub" href="https://github.com/ChinaCivAI/chinaciv" rel="noopener">code</a>
+		</p>
+		<p class="mt-2 text-sm" style="font-family: 'Space Mono', monospace;">
+			<span class="lbl">Also</span><a class="link-main" href="https://roseocean.ai" rel="noopener">RoseOcean ↗</a>
+			<span class="sep">·</span><a class="link-main" href="https://neoball.co" rel="noopener">NeoBall ↗</a>
 		</p>
 
 		<!-- Subtle accent line -->
@@ -297,7 +285,9 @@
 
 <style>
 	.link-main { color: #fff; text-decoration: none; position: relative; z-index: 30; cursor: pointer; }
-	.link-sub { color: #888; font-size: 0.75rem; margin-left: 1rem; text-decoration: none; position: relative; z-index: 30; cursor: pointer; }
+	.lbl { color: #888; font-size: 0.75rem; margin-right: 1rem; }
+	.sep { color: #888; margin: 0 0.6rem; }
+	.link-sub { color: #888; font-size: 0.75rem; text-decoration: none; position: relative; z-index: 30; cursor: pointer; }
 	.link-main:hover, .link-sub:hover { text-decoration: underline; }
 	.link-main:focus-visible, .link-sub:focus-visible { outline: 1px solid #fff; outline-offset: 4px; }
 	:global(body) {
